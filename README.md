@@ -25,6 +25,7 @@ Application web simple pour gerer des taches quotidiennes avec filtres et sauveg
 - `src/App.css` / `src/index.css`
 
 ## Installation
+Pre-requis: Node.js 18+
 ```bash
 npm install
 ```
