@@ -3,6 +3,7 @@ import TaskInput from './components/TaskInput'
 import TaskList from './components/TaskList'
 import Filter from './components/Filter'
 import { generateId } from './utils/id'
+import { formatDate } from './utils/date'
 import './App.css'
 
 const STORAGE_KEY = 'productivity_tasks_v1'
@@ -68,6 +69,15 @@ function App() {
     return { total, done, percent }
   }, [tasks])
 
+  const lastUpdated = useMemo(() => {
+    if (tasks.length === 0) return ''
+    const latest = tasks
+      .map((task) => task.created_at)
+      .sort()
+      .slice(-1)[0]
+    return formatDate(latest)
+  }, [tasks])
+
   return (
     <div className="app">
       <header className="header">
@@ -107,6 +117,9 @@ function App() {
 
       <footer className="footer">
         <small>Les donnees sont sauvegardees dans le navigateur.</small>
+        {lastUpdated ? (
+          <small>Derniere tache ajoutee: {lastUpdated}</small>
+        ) : null}
       </footer>
     </div>
   )

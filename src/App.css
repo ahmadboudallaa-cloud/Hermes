@@ -194,6 +194,10 @@
   color: #6b7280;
 }
 
+.footer small {
+  display: block;
+}
+
 @media (max-width: 640px) {
   .task {
     grid-template-columns: 1fr;
