@@ -2,7 +2,11 @@ import TaskItem from './TaskItem'
 
 function TaskList({ tasks, onToggle, onDelete }) {
   if (tasks.length === 0) {
-    return <p className="empty">Aucune tache disponible.</p>
+    return (
+      <p className="empty" role="status">
+        Aucune tache disponible.
+      </p>
+    )
   }
 
   return (
