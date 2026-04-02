@@ -6,7 +6,7 @@ function TaskList({ tasks, onToggle, onDelete }) {
   }
 
   return (
-    <ul className="task-list">
+    <ul className="task-list" aria-live="polite">
       {tasks.map((task) => (
         <TaskItem
           key={task.id}
