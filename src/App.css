@@ -144,6 +144,10 @@
   background: #ffffff;
 }
 
+.task:hover {
+  background: #f8fafc;
+}
+
 .task.done .title {
   text-decoration: line-through;
   color: #9ca3af;
