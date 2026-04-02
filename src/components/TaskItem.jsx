@@ -18,7 +18,9 @@ function TaskItem({ task, onToggle, onDelete }) {
         />
         <span className="title">{task.title}</span>
       </label>
-      <span className="date">{dateLabel}</span>
+      <span className="date" title={task.created_at}>
+        {dateLabel}
+      </span>
       <button
         className="delete"
         onClick={() => onDelete(task.id)}
