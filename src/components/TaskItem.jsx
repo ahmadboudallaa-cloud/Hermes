@@ -9,12 +9,21 @@ function TaskItem({ task, onToggle, onDelete }) {
         <input
           type="checkbox"
           checked={task.completed}
+          aria-label={
+            task.completed
+              ? 'Marquer comme non terminee'
+              : 'Marquer comme terminee'
+          }
           onChange={() => onToggle(task.id)}
         />
         <span className="title">{task.title}</span>
       </label>
       <span className="date">{dateLabel}</span>
-      <button className="delete" onClick={() => onDelete(task.id)}>
+      <button
+        className="delete"
+        onClick={() => onDelete(task.id)}
+        aria-label={`Supprimer ${task.title}`}
+      >
         Supprimer
       </button>
     </li>

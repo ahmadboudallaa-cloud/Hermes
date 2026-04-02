@@ -23,12 +23,15 @@ function TaskInput({ onAdd }) {
           type="text"
           placeholder="Ajouter une tache..."
           value={title}
+          aria-label="Titre de la tache"
           onChange={(event) => {
             setTitle(event.target.value)
             if (error) setError('')
           }}
         />
-        <button type="submit">Ajouter</button>
+        <button type="submit" aria-label="Ajouter la tache">
+          Ajouter
+        </button>
       </div>
       {error ? <p className="error">{error}</p> : null}
     </form>
