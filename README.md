@@ -34,6 +34,11 @@ npm install
 npm run dev
 ```
 
+## Scripts utiles
+- `npm run dev` : serveur de developpement
+- `npm run build` : build production
+- `npm run preview` : previsualisation
+
 ## Build production
 ```bash
 npm run build
