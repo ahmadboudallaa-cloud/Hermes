@@ -83,7 +83,7 @@ function App() {
       <header className="header">
         <div>
           <h1>Productivity Dashboard</h1>
-          <p>Gerez vos taches simplement, une a une.</p>
+          <p>Gerez vos taches simplement, une etape a la fois.</p>
         </div>
         <div className="stats">
           <div>
