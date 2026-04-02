@@ -7,7 +7,7 @@ function TaskInput({ onAdd }) {
 
   const handleSubmit = (event) => {
     event.preventDefault()
-    const value = title.trim()
+    const value = title.trim().replace(/\s+/g, ' ')
     if (!value) {
       setError('Le champ ne doit pas etre vide.')
       return
