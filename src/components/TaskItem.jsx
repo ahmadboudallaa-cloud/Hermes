@@ -23,6 +23,7 @@ function TaskItem({ task, onToggle, onDelete }) {
         className="delete"
         onClick={() => onDelete(task.id)}
         aria-label={`Supprimer ${task.title}`}
+        title="Supprimer la tache"
       >
         Supprimer
       </button>
