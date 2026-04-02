@@ -3,6 +3,7 @@ import { useState } from 'react'
 function TaskInput({ onAdd }) {
   const [title, setTitle] = useState('')
   const [error, setError] = useState('')
+  const isDisabled = title.trim().length === 0
 
   const handleSubmit = (event) => {
     event.preventDefault()
@@ -29,7 +30,7 @@ function TaskInput({ onAdd }) {
             if (error) setError('')
           }}
         />
-        <button type="submit" aria-label="Ajouter la tache">
+        <button type="submit" aria-label="Ajouter la tache" disabled={isDisabled}>
           Ajouter
         </button>
       </div>
