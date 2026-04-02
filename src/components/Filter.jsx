@@ -4,7 +4,7 @@ const filters = [
   { id: 'pending', label: 'Pending' },
 ]
 
-function Filter({ value, onChange }) {
+function Filter({ value, onChange, counts }) {
   return (
     <div className="filters">
       {filters.map((filter) => (
@@ -14,7 +14,7 @@ function Filter({ value, onChange }) {
           onClick={() => onChange(filter.id)}
           type="button"
         >
-          {filter.label}
+          {filter.label} ({counts?.[filter.id] ?? 0})
         </button>
       ))}
     </div>

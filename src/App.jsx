@@ -92,7 +92,11 @@ function App() {
 
       <main className="card">
         <TaskInput onAdd={addTask} />
-        <Filter value={filter} onChange={setFilter} />
+        <Filter
+          value={filter}
+          onChange={setFilter}
+          counts={{ all: stats.total, completed: stats.done, pending: stats.total - stats.done }}
+        />
         <TaskList
           tasks={filteredTasks}
           onToggle={toggleTask}
