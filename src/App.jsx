@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import TaskInput from './components/TaskInput'
 import TaskList from './components/TaskList'
 import Filter from './components/Filter'
+import { generateId } from './utils/id'
 import './App.css'
 
 const STORAGE_KEY = 'productivity_tasks_v1'
@@ -40,7 +41,7 @@ function App() {
 
   const addTask = (title) => {
     const newTask = {
-      id: Date.now(),
+      id: generateId(),
       title,
       completed: false,
       created_at: new Date().toISOString(),
