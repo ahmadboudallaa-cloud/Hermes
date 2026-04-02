@@ -48,6 +48,9 @@ npm run preview
 ## Donnees
 Les taches sont sauvegardees dans le navigateur via `localStorage` (cle: `productivity_tasks_v1`).
 
+## Limites
+- Les donnees restent locales au navigateur (pas de base de donnees).
+
 ## User Stories couvertes
 - US-01 Ajouter une tache
 - US-02 Marquer une tache comme terminee
