@@ -26,6 +26,7 @@ function TaskInput({ onAdd }) {
           value={title}
           aria-label="Titre de la tache"
           autoComplete="off"
+          maxLength={80}
           onChange={(event) => {
             setTitle(event.target.value)
             if (error) setError('')
