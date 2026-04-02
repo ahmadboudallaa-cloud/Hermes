@@ -1,9 +1,7 @@
+import { formatDate } from '../utils/date'
+
 function TaskItem({ task, onToggle, onDelete }) {
-  const dateLabel = new Date(task.created_at).toLocaleDateString('fr-FR', {
-    day: '2-digit',
-    month: 'short',
-    year: 'numeric',
-  })
+  const dateLabel = formatDate(task.created_at)
 
   return (
     <li className={task.completed ? 'task done' : 'task'}>
