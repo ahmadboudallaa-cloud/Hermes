@@ -25,6 +25,7 @@ function TaskInput({ onAdd }) {
           placeholder="Ajouter une tache..."
           value={title}
           aria-label="Titre de la tache"
+          autoComplete="off"
           onChange={(event) => {
             setTitle(event.target.value)
             if (error) setError('')
